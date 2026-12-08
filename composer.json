@@ -31,7 +31,7 @@
     },
     "require-dev": {
         "ext-pcntl": "*",
-        "phpunit/phpunit": "^12.5.47"
+        "phpunit/phpunit": "^12.5.48"
     },
     "autoload": {
         "classmap": [
